@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+tensorflow
+scikeras[tensorflow]
+streamlit
